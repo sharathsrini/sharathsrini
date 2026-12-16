@@ -18,16 +18,16 @@ I write software for machines and data that have to work outside the lab. I join
 
 ### Stack
 
-**Robotics** &nbsp; ROS, ROS&nbsp;2, multi-master ROS, Nav2, Isaac Sim, NVIDIA Jetson, SLAM, NDT localisation, multi-lidar, Hybrid&nbsp;A\*, model predictive control, PID, Kalman and particle filters, fleet management, private 5G<br>
-**Vision** &nbsp; OpenCV, CNN classifiers, semantic segmentation, object detection, Azure Vision, Groq Llama Vision<br>
-**Machine learning** &nbsp; PyTorch, TensorFlow, Keras, anomaly detection, isolation forest, MAD and z-score, time-series forecasting, deep reinforcement learning, vision-language-action models<br>
-**LLMs and agents** &nbsp; LangChain, LangGraph, CrewAI, Azure AI Foundry and Agent Service, Azure OpenAI, Copilot Studio, Gemini, Snowflake Cortex, RAG, vector stores<br>
-**Data** &nbsp; Snowflake, Snowpark, dbt, Oracle, SAP BODS, Azure Data Factory, Postgres, Streamlit, ETL, warehouse migration<br>
-**Cloud** &nbsp; AWS SageMaker, RoboMaker, S3, CloudWatch, Azure ML, Azure IoT, AKS, Terraform<br>
-**Build and ship** &nbsp; Docker, Kubernetes, Jenkins, GitHub Actions, Azure DevOps, Git, Linux<br>
-**Business systems** &nbsp; SAP HANA, ServiceNow<br>
-**Languages** &nbsp; Python, C++, C, SQL, Kotlin, Swift<br>
-**Hardware** &nbsp; ECU firmware, battery management, radar and inertial sensors
+- **Robotics:** ROS, ROS&nbsp;2, multi-master ROS, Nav2, Isaac Sim, NVIDIA Jetson, SLAM, NDT localisation, multi-lidar, Hybrid&nbsp;A\*, model predictive control, PID, Kalman and particle filters, fleet management, private 5G
+- **Vision:** OpenCV, CNN classifiers, semantic segmentation, object detection, Azure Vision, Groq Llama Vision
+- **Machine learning:** PyTorch, TensorFlow, Keras, anomaly detection, isolation forest, MAD and z-score, time-series forecasting, deep reinforcement learning, vision-language-action models
+- **LLMs and agents:** LangChain, LangGraph, CrewAI, Azure AI Foundry and Agent Service, Azure OpenAI, Copilot Studio, Gemini, Snowflake Cortex, RAG, vector stores
+- **Data:** Snowflake, Snowpark, dbt, Oracle, SAP BODS, Azure Data Factory, Postgres, Streamlit, ETL, warehouse migration
+- **Cloud:** AWS SageMaker, RoboMaker, S3, CloudWatch, Azure ML, Azure IoT, AKS, Terraform
+- **Build and ship:** Docker, Kubernetes, Jenkins, GitHub Actions, Azure DevOps, Git, Linux
+- **Business systems:** SAP HANA, ServiceNow
+- **Languages:** Python, C++, C, SQL, Kotlin, Swift
+- **Hardware:** ECU firmware, battery management, radar and inertial sensors
 
 ### Activity
 

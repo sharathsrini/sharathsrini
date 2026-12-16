@@ -97,14 +97,19 @@ def svg_card(days, stats, placeholder=False):
         for num, lab in facts:
             p.append(f'<text x="{x}" y="66" font-family="{FONT}"><tspan fill="{FG}" font-size="15" font-weight="700">{escape(num)}</tspan><tspan fill="{MUTE}" font-size="12.5" dx="6">{escape(lab)}</tspan></text>')
             x += 70 + 7.2 * len(lab)
-    last_month = None
+    labels = []
     for i, w in enumerate(weeks):
         first = next((d for d in w if d), None)
         if first:
-            m = dt.date.fromisoformat(first["date"]).strftime("%b")
-            if m != last_month and i < len(weeks) - 2:
-                p.append(f'<text x="{left + i * (cell + gap)}" y="{top - 8}" fill="{MUTE}" font-family="{MONO}" font-size="10">{m}</text>')
-                last_month = m
+            day = dt.date.fromisoformat(first["date"])
+            # label a month at the first week that starts inside it, like GitHub does
+            if day.day <= 7 and i < len(weeks) - 2:
+                labels.append((i, day.strftime("%b")))
+    if len(labels) > 1 and labels[1][0] - labels[0][0] < 3:
+        labels.pop(0)
+    for i, m in labels:
+        p.append(f'<text x="{left + i * (cell + gap)}" y="{top - 8}" fill="{MUTE}" font-family="{FONT}" font-size="11.5" font-weight="600">{m}</text>')
+    for i, w in enumerate(weeks):
         for wd, d in enumerate(w):
             if d is None:
                 continue
