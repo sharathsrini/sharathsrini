@@ -10,7 +10,7 @@
 - **Two research papers submitted in 2026**, on agents that tune a robot's ROS&nbsp;2 settings and on fine-tuning a small vision-language-action model
 - **Hannover Messe 2026:** showed our warehouse robots and their Isaac Sim copies
 - **Infosys Mysore Development Centre MVP** in 2020, and first prize in a smart retail hackathon
-- **156 stars** on my [Kalman filter notebooks](https://github.com/sharathsrini/Kalman-Filter-for-Sensor-Fusion)
+- **[Fool the filter](https://sharathsrini.github.io/fusion/):** a Kalman filter you can try to break in your browser, with a free eight-chapter course behind it
 - **Mentor** to four engineers, and guide to three more on the robotics team
 
 <img src="assets/focus.svg" width="100%" alt="Three areas: robots and vehicles, data and machine learning, and AI agents">
@@ -29,7 +29,7 @@
 |---|---|---|
 | **[Agentic Invoice Auditor](https://github.com/sharathsrini/Agentic-Invoice-Auditor)** | Agents that read, translate and check invoices against an ERP, and hand doubtful ones to a person | Python, LangGraph |
 | **[Temi SAP Control](https://github.com/sharathsrini/Temi-Sap-Control)** | Turns SAP HANA commands into moves for a Temi service robot | Kotlin, Android |
-| **[Kalman Filter for Sensor Fusion](https://github.com/sharathsrini/Kalman-Filter-for-Sensor-Fusion)** ★ 156 | Predict, measure, correct: from 1D intuition to IMU and GPS fusion | Python, Jupyter |
+| **[Kalman Filter for Sensor Fusion](https://github.com/sharathsrini/Kalman-Filter-for-Sensor-Fusion)** ★ 156 | A course and a tested package that fuse wheels, IMU and GPS. [Try it live](https://sharathsrini.github.io/fusion/) | Python, Jupyter |
 | **[Particle Filter](https://github.com/sharathsrini/Particle-Filter)** ★ 25 | Localises a car from noisy measurements with weighted guesses | C++ |
 | **[Path planning](https://github.com/sharathsrini/Path-Planning-For-Autonomous-Vehicles)** | Hybrid A\* paths for a car-like robot, checked against its full footprint | Python |
 | **[Capstone: ROS on a real car](https://github.com/sharathsrini/Capstone-Project)** | Waypoints, traffic lights and drive-by-wire, with team Auto.io | ROS, C++, Python |
