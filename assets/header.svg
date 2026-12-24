@@ -50,14 +50,14 @@
     <g class="fade"><circle class="dot" cx="7" cy="86" r="6" fill="#1fd17f"/><text class="tag" x="22" y="91" fill="#9aa3b2">Infosys · Strategic Technology Group</text></g>
     <text class="name fade f2" x="0" y="170">Sharath Srinivasan</text>
     <text class="role fade f3" x="0" y="214">Specialist Programmer · robots, data and AI agents</text>
-    <g class="fade f3" transform="translate(0 252)">
+    <g transform="translate(0 252)"><g class="fade f3">
       <rect width="112" height="32" rx="16" fill="#3d7bff" fill-opacity=".14" stroke="#3d7bff" stroke-opacity=".5"/>
       <text class="tag" x="56" y="21" text-anchor="middle" fill="#8db4ff">Robotics</text>
       <rect x="124" width="150" height="32" rx="16" fill="#ffb400" fill-opacity=".12" stroke="#ffb400" stroke-opacity=".5"/>
       <text class="tag" x="199" y="21" text-anchor="middle" fill="#ffcc4d">Data &amp; ML</text>
       <rect x="286" width="120" height="32" rx="16" fill="#1fd17f" fill-opacity=".12" stroke="#1fd17f" stroke-opacity=".5"/>
       <text class="tag" x="346" y="21" text-anchor="middle" fill="#6fe8aa">AI agents</text>
-    </g>
+    </g></g>
   </g>
 
   <!-- lidar sweep -->
